@@ -55,9 +55,9 @@ Building reliable cloud infrastructure for better healthcare
 <!-- GITHUB_STATS_START -->
 | Stat | Count |
 |:-----|------:|
-| 💻 Total Commits (30d) | **131** |
+| 💻 Total Commits (30d) | **128** |
 | 🔁 Pull Requests | **15** |
-| 📂 Repos Contributed To | **12** |
+| 📂 Repos Contributed To | **10** |
 | 🏢 Total Org Repos | **45** |
 <!-- GITHUB_STATS_END -->
 
@@ -89,7 +89,7 @@ Building reliable cloud infrastructure for better healthcare
 | [`gcp-cloudrun-sources`](https://github.com/agilusdiagnostics/gcp-cloudrun-sources) | `Python` | **35** | 🟪🟪🟪🟦🟦🟦🟦 |
 | [`shared-actions`](https://github.com/agilusdiagnostics/shared-actions) | `Shell` | **33** | 🟪🟪🟪🟦🟦🟦🟦 |
 | [`consumer-web`](https://github.com/agilusdiagnostics/consumer-web) | `TypeScript` | **3** | 🟪 |
-| [`agilus-pulse-portal`](https://github.com/agilusdiagnostics/agilus-pulse-portal) | `TypeScript` | **2** | 🟪 |
+| [`consumer-service`](https://github.com/agilusdiagnostics/consumer-service) | `Java` | **2** | 🟪 |
 <!-- WORKING_ON_END -->
 
 ---
@@ -106,7 +106,7 @@ Building reliable cloud infrastructure for better healthcare
 | `agilus-pulse-portal` | 3 | 0 | 1 | 1 | 🟩🟩🟩🟩 ⬜ 🟩🟩 🟩🟩 | **5** | ✔️ |
 <!-- WEEKLY_ACTIVITY_END -->
 
-> 🔄 Auto-updated every 6 hours via GitHub Actions. Last updated: **November 28, 2026 06:25 AM IST**
+> 🔄 Auto-updated every 6 hours via GitHub Actions. Last updated: **November 28, 2026 08:21 PM IST**
 
 ---
 
