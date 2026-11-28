@@ -100,13 +100,13 @@ Building reliable cloud infrastructure for better healthcare
 | Repository | W‑3 | W‑2 | W‑1 | Now | Activity Graph | Last 4w Commits | Trend |
 |:-----------|----:|----:|----:|----:|:------|:------:|:-----:|
 | `.github-private` | 21 | 20 | 25 | 28 | 🟩🟩🟩 🟩🟩🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 | **94** | ⬆️ |
+| `gcp-platform-ops` | 3 | 12 | 24 | 9 | 🟩 🟩🟩 🟩🟩🟩🟩 🟩🟩 | **48** | ⚠️ |
+| `gcp-cloudrun-sources` | 12 | 9 | 10 | 7 | 🟩🟩🟩🟩 🟩🟩🟩 🟩🟩🟩🟩 🟩🟩🟩 | **38** | ⚠️ |
 | `phlebo-parent` | 7 | 10 | 6 | 13 | 🟩🟩🟩 🟩🟩🟩🟩 🟩🟩 🟩🟩🟩🟩 | **36** | 🔥 |
-| `consumer-web` | 5 | 4 | 4 | 2 | 🟩🟩🟩🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 🟩🟩 | **15** | ⚠️ |
 | `pulse-cms-service` | 2 | 4 | 5 | 1 | 🟩🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 🟩 | **12** | ⚠️ |
-| `agilus-pulse-portal` | 3 | 0 | 1 | 1 | 🟩🟩🟩🟩 ⬜ 🟩🟩 🟩🟩 | **5** | ✔️ |
 <!-- WEEKLY_ACTIVITY_END -->
 
-> 🔄 Auto-updated every 6 hours via GitHub Actions. Last updated: **November 28, 2026 08:21 PM IST**
+> 🔄 Auto-updated every 6 hours via GitHub Actions. Last updated: **November 29, 2026 04:41 AM IST**
 
 ---
 
