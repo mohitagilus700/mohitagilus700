@@ -99,14 +99,14 @@ Building reliable cloud infrastructure for better healthcare
 <!-- WEEKLY_ACTIVITY_START -->
 | Repository | W‑3 | W‑2 | W‑1 | Now | Activity Graph | Last 4w Commits | Trend |
 |:-----------|----:|----:|----:|----:|:------|:------:|:-----:|
-| `.github-private` | 21 | 20 | 25 | 28 | 🟩🟩🟩 🟩🟩🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 | **94** | ⬆️ |
-| `gcp-platform-ops` | 3 | 12 | 24 | 9 | 🟩 🟩🟩 🟩🟩🟩🟩 🟩🟩 | **48** | ⚠️ |
-| `gcp-cloudrun-sources` | 12 | 9 | 10 | 7 | 🟩🟩🟩🟩 🟩🟩🟩 🟩🟩🟩🟩 🟩🟩🟩 | **38** | ⚠️ |
-| `phlebo-parent` | 7 | 10 | 6 | 13 | 🟩🟩🟩 🟩🟩🟩🟩 🟩🟩 🟩🟩🟩🟩 | **36** | 🔥 |
+| `.github-private` | 20 | 20 | 26 | 28 | 🟩🟩🟩 🟩🟩🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 | **94** | ✔️ |
+| `gcp-platform-ops` | 4 | 12 | 24 | 8 | 🟩 🟩🟩 🟩🟩🟩🟩 🟩🟩 | **48** | ⚠️ |
+| `gcp-cloudrun-sources` | 13 | 8 | 10 | 7 | 🟩🟩🟩🟩 🟩🟩🟩 🟩🟩🟩🟩 🟩🟩🟩 | **38** | ⚠️ |
+| `phlebo-parent` | 7 | 10 | 6 | 14 | 🟩🟩 🟩🟩🟩 🟩🟩 🟩🟩🟩🟩 | **37** | 🔥 |
 | `pulse-cms-service` | 2 | 4 | 5 | 1 | 🟩🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 🟩 | **12** | ⚠️ |
 <!-- WEEKLY_ACTIVITY_END -->
 
-> 🔄 Auto-updated every 6 hours via GitHub Actions. Last updated: **November 29, 2026 04:41 AM IST**
+> 🔄 Auto-updated every 6 hours via GitHub Actions. Last updated: **November 29, 2026 10:24 AM IST**
 
 ---
 
