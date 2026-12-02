@@ -55,9 +55,9 @@ Building reliable cloud infrastructure for better healthcare
 <!-- GITHUB_STATS_START -->
 | Stat | Count |
 |:-----|------:|
-| 💻 Total Commits (30d) | **157** |
+| 💻 Total Commits (30d) | **165** |
 | 🔁 Pull Requests | **15** |
-| 📂 Repos Contributed To | **11** |
+| 📂 Repos Contributed To | **12** |
 | 🏢 Total Org Repos | **45** |
 <!-- GITHUB_STATS_END -->
 
@@ -85,11 +85,11 @@ Building reliable cloud infrastructure for better healthcare
 <!-- WORKING_ON_START -->
 | Repository | Language | My Commits (30d) | Activity |
 |:-----------|:--------:|:----------------:|:---------|
-| [`gcp-platform-ops`](https://github.com/agilusdiagnostics/gcp-platform-ops) | `Shell` | **64** | 🟪🟪🟪🟦🟦🟦🟦🟩🟩🟩 |
-| [`gcp-cloudrun-sources`](https://github.com/agilusdiagnostics/gcp-cloudrun-sources) | `Python` | **43** | 🟪🟪🟪🟦🟦🟦🟦 |
-| [`shared-actions`](https://github.com/agilusdiagnostics/shared-actions) | `Shell` | **38** | 🟪🟪🟪🟦🟦🟦 |
+| [`gcp-platform-ops`](https://github.com/agilusdiagnostics/gcp-platform-ops) | `Shell` | **68** | 🟪🟪🟪🟦🟦🟦🟦🟩🟩🟩 |
+| [`gcp-cloudrun-sources`](https://github.com/agilusdiagnostics/gcp-cloudrun-sources) | `Python` | **45** | 🟪🟪🟪🟦🟦🟦🟦 |
+| [`shared-actions`](https://github.com/agilusdiagnostics/shared-actions) | `Shell` | **37** | 🟪🟪🟪🟦🟦 |
 | [`consumer-web`](https://github.com/agilusdiagnostics/consumer-web) | `TypeScript` | **3** | 🟪 |
-| [`consumer-service`](https://github.com/agilusdiagnostics/consumer-service) | `Java` | **2** | 🟪 |
+| [`consumer-app`](https://github.com/agilusdiagnostics/consumer-app) | `TypeScript` | **3** | 🟪 |
 <!-- WORKING_ON_END -->
 
 ---
@@ -99,14 +99,14 @@ Building reliable cloud infrastructure for better healthcare
 <!-- WEEKLY_ACTIVITY_START -->
 | Repository | W‑3 | W‑2 | W‑1 | Now | Activity Graph | Last 4w Commits | Trend |
 |:-----------|----:|----:|----:|----:|:------|:------:|:-----:|
-| `gcp-platform-ops` | 2 | 20 | 19 | 9 | 🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 🟩🟩 | **50** | ⚠️ |
-| `phlebo-parent` | 6 | 9 | 9 | 17 | 🟩🟩 🟩🟩🟩 🟩🟩🟩 🟩🟩🟩🟩 | **41** | 🔥 |
-| `gcp-cloudrun-sources` | 7 | 13 | 9 | 9 | 🟩🟩🟩 🟩🟩🟩🟩 🟩🟩🟩 🟩🟩🟩 | **38** | ✔️ |
-| `elastic-service` | 0 | 1 | 5 | 1 | ⬜ 🟩 🟩🟩🟩🟩 🟩 | **7** | ⚠️ |
-| `edos-service-java` | 1 | 0 | 0 | 4 | 🟩 ⬜ ⬜ 🟩🟩🟩🟩 | **5** | ✨ |
+| `gcp-cloudrun-sources` | 9 | 11 | 8 | 10 | 🟩🟩🟩🟩 🟩🟩🟩🟩 🟩🟩🟩 🟩🟩🟩🟩 | **38** | ⬆️ |
+| `pulse-cms-service` | 1 | 7 | 2 | 5 | 🟩 🟩🟩🟩🟩 🟩🟩 🟩🟩🟩 | **15** | 🔥 |
+| `tracking-web` | 0 | 2 | 0 | 0 | ⬜ 🟩🟩🟩🟩 ⬜ ⬜ | **2** | 💤 |
+| `tracking-service` | 0 | 2 | 0 | 0 | ⬜ 🟩🟩🟩🟩 ⬜ ⬜ | **2** | 💤 |
+| `sentinel-service` | 1 | 1 | 0 | 0 | 🟩🟩🟩🟩 🟩🟩🟩🟩 ⬜ ⬜ | **2** | 💤 |
 <!-- WEEKLY_ACTIVITY_END -->
 
-> 🔄 Auto-updated every 6 hours via GitHub Actions. Last updated: **December 01, 2026 01:49 PM IST**
+> 🔄 Auto-updated every 6 hours via GitHub Actions. Last updated: **December 02, 2026 03:24 PM IST**
 
 ---
 
