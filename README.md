@@ -55,7 +55,7 @@ Building reliable cloud infrastructure for better healthcare
 <!-- GITHUB_STATS_START -->
 | Stat | Count |
 |:-----|------:|
-| 💻 Total Commits (30d) | **187** |
+| 💻 Total Commits (30d) | **188** |
 | 🔁 Pull Requests | **15** |
 | 📂 Repos Contributed To | **12** |
 | 🏢 Total Org Repos | **45** |
@@ -71,10 +71,10 @@ Building reliable cloud infrastructure for better healthcare
 | **PHP** | 🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦 | `41.7%` |
 | **JavaScript** | 🟨🟨🟨🟨🟨🟨🟨🟨🟨 | `36.9%` |
 | **CSS** | 🟪🟪 | `8.7%` |
-| **Java** | 🟧 | `5.0%` |
+| **Java** | 🟧 | `5.1%` |
 | **TypeScript** | 🟦 | `4.4%` |
 | **SCSS** | 🟦 | `1.2%` |
-| **Shell** | 🟩 | `1.0%` |
+| **Shell** | 🟩 | `1.1%` |
 | **Python** | 🟦 | `1.0%` |
 <!-- TOP_LANGUAGES_END -->
 
@@ -85,9 +85,9 @@ Building reliable cloud infrastructure for better healthcare
 <!-- WORKING_ON_START -->
 | Repository | Language | My Commits (30d) | Activity |
 |:-----------|:--------:|:----------------:|:---------|
-| [`gcp-platform-ops`](https://github.com/agilusdiagnostics/gcp-platform-ops) | `Shell` | **97** | 🟪🟪🟪🟦🟦🟦🟦🟩🟩🟩 |
-| [`gcp-cloudrun-sources`](https://github.com/agilusdiagnostics/gcp-cloudrun-sources) | `Python` | **43** | 🟪🟪🟪🟦 |
-| [`shared-actions`](https://github.com/agilusdiagnostics/shared-actions) | `Shell` | **34** | 🟪🟪🟪🟦 |
+| [`gcp-platform-ops`](https://github.com/agilusdiagnostics/gcp-platform-ops) | `Shell` | **102** | 🟪🟪🟪🟦🟦🟦🟦🟩🟩🟩 |
+| [`gcp-cloudrun-sources`](https://github.com/agilusdiagnostics/gcp-cloudrun-sources) | `Python` | **41** | 🟪🟪🟪🟦 |
+| [`shared-actions`](https://github.com/agilusdiagnostics/shared-actions) | `Shell` | **32** | 🟪🟪🟪 |
 | [`consumer-app`](https://github.com/agilusdiagnostics/consumer-app) | `TypeScript` | **3** | 🟪 |
 | [`tracking-web`](https://github.com/agilusdiagnostics/tracking-web) | `TypeScript` | **2** | 🟪 |
 <!-- WORKING_ON_END -->
@@ -99,14 +99,14 @@ Building reliable cloud infrastructure for better healthcare
 <!-- WEEKLY_ACTIVITY_START -->
 | Repository | W‑3 | W‑2 | W‑1 | Now | Activity Graph | Last 4w Commits | Trend |
 |:-----------|----:|----:|----:|----:|:------|:------:|:-----:|
-| `gcp-platform-ops` | 12 | 22 | 11 | 48 | 🟩 🟩🟩 🟩 🟩🟩🟩🟩 | **93** | 🔥 |
-| `phlebo-parent` | 5 | 9 | 13 | 18 | 🟩🟩 🟩🟩 🟩🟩🟩 🟩🟩🟩🟩 | **45** | 🔥 |
-| `gcp-cloudrun-sources` | 8 | 10 | 8 | 16 | 🟩🟩 🟩🟩🟩 🟩🟩 🟩🟩🟩🟩 | **42** | 🔥 |
-| `elastic-service` | 0 | 6 | 0 | 2 | ⬜ 🟩🟩🟩🟩 ⬜ 🟩🟩 | **8** | ✨ |
-| `user-service` | 0 | 0 | 0 | 0 | ⬜⬜⬜⬜ | **0** | 💤 |
+| `.github-private` | 20 | 24 | 28 | 28 | 🟩🟩🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 | **100** | ✔️ |
+| `consumer-web` | 1 | 7 | 2 | 1 | 🟩 🟩🟩🟩🟩 🟩🟩 🟩 | **11** | ⚠️ |
+| `tracking-service` | 0 | 2 | 0 | 0 | ⬜ 🟩🟩🟩🟩 ⬜ ⬜ | **2** | 💤 |
+| `tracking-web` | 0 | 2 | 0 | 0 | ⬜ 🟩🟩🟩🟩 ⬜ ⬜ | **2** | 💤 |
+| `phlebo-app` | 0 | 0 | 0 | 2 | ⬜ ⬜ ⬜ 🟩🟩🟩🟩 | **2** | ✨ |
 <!-- WEEKLY_ACTIVITY_END -->
 
-> 🔄 Auto-updated every 6 hours via GitHub Actions. Last updated: **December 04, 2026 02:56 PM IST**
+> 🔄 Auto-updated every 6 hours via GitHub Actions. Last updated: **December 05, 2026 01:40 AM IST**
 
 ---
 
