@@ -99,14 +99,14 @@ Building reliable cloud infrastructure for better healthcare
 <!-- WEEKLY_ACTIVITY_START -->
 | Repository | W‑3 | W‑2 | W‑1 | Now | Activity Graph | Last 4w Commits | Trend |
 |:-----------|----:|----:|----:|----:|:------|:------:|:-----:|
-| `gcp-platform-ops` | 12 | 24 | 9 | 57 | 🟩 🟩🟩 🟩 🟩🟩🟩🟩 | **102** | 🔥 |
-| `.github-private` | 20 | 25 | 28 | 28 | 🟩🟩🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 | **101** | ✔️ |
-| `gcp-cloudrun-sources` | 9 | 10 | 7 | 17 | 🟩🟩🟩 🟩🟩🟩 🟩🟩 🟩🟩🟩🟩 | **43** | 🔥 |
+| `gcp-platform-ops` | 12 | 24 | 8 | 86 | 🟩 🟩🟩 🟩 🟩🟩🟩🟩 | **130** | 🔥 |
+| `.github-private` | 20 | 26 | 28 | 28 | 🟩🟩🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 | **102** | ✔️ |
+| `gcp-cloudrun-sources` | 8 | 10 | 7 | 18 | 🟩🟩 🟩🟩🟩 🟩🟩 🟩🟩🟩🟩 | **43** | 🔥 |
 | `consumer-web` | 4 | 4 | 2 | 1 | 🟩🟩🟩🟩 🟩🟩🟩🟩 🟩🟩 🟩 | **11** | ⚠️ |
 | `tracking-service` | 0 | 2 | 0 | 1 | ⬜ 🟩🟩🟩🟩 ⬜ 🟩🟩 | **3** | ✨ |
 <!-- WEEKLY_ACTIVITY_END -->
 
-> 🔄 Auto-updated every 6 hours via GitHub Actions. Last updated: **December 06, 2026 05:10 AM IST**
+> 🔄 Auto-updated every 6 hours via GitHub Actions. Last updated: **December 06, 2026 10:39 AM IST**
 
 ---
 
