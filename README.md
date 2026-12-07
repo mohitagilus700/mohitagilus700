@@ -55,10 +55,10 @@ Building reliable cloud infrastructure for better healthcare
 <!-- GITHUB_STATS_START -->
 | Stat | Count |
 |:-----|------:|
-| 💻 Total Commits (30d) | **216** |
+| 💻 Total Commits (30d) | **242** |
 | 🔁 Pull Requests | **15** |
-| 📂 Repos Contributed To | **11** |
-| 🏢 Total Org Repos | **45** |
+| 📂 Repos Contributed To | **13** |
+| 🏢 Total Org Repos | **46** |
 <!-- GITHUB_STATS_END -->
 
 ---
@@ -69,12 +69,12 @@ Building reliable cloud infrastructure for better healthcare
 | Language | Usage | Share |
 |:---------|:------|------:|
 | **PHP** | 🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦 | `41.6%` |
-| **JavaScript** | 🟨🟨🟨🟨🟨🟨🟨🟨🟨 | `36.9%` |
+| **JavaScript** | 🟨🟨🟨🟨🟨🟨🟨🟨🟨 | `36.8%` |
 | **CSS** | 🟪🟪 | `8.7%` |
-| **Java** | 🟧 | `5.1%` |
+| **Java** | 🟧 | `5.2%` |
 | **TypeScript** | 🟦 | `4.4%` |
 | **SCSS** | 🟦 | `1.2%` |
-| **Shell** | 🟩 | `1.1%` |
+| **Shell** | 🟩 | `1.2%` |
 | **Python** | 🟦 | `1.0%` |
 <!-- TOP_LANGUAGES_END -->
 
@@ -85,11 +85,11 @@ Building reliable cloud infrastructure for better healthcare
 <!-- WORKING_ON_START -->
 | Repository | Language | My Commits (30d) | Activity |
 |:-----------|:--------:|:----------------:|:---------|
-| [`gcp-platform-ops`](https://github.com/agilusdiagnostics/gcp-platform-ops) | `Shell` | **132** | 🟪🟪🟪🟦🟦🟦🟦🟩🟩🟩 |
-| [`gcp-cloudrun-sources`](https://github.com/agilusdiagnostics/gcp-cloudrun-sources) | `Python` | **41** | 🟪🟪🟪 |
+| [`gcp-platform-ops`](https://github.com/agilusdiagnostics/gcp-platform-ops) | `Shell` | **153** | 🟪🟪🟪🟦🟦🟦🟦🟩🟩🟩 |
+| [`gcp-cloudrun-sources`](https://github.com/agilusdiagnostics/gcp-cloudrun-sources) | `Python` | **43** | 🟪🟪🟪 |
 | [`shared-actions`](https://github.com/agilusdiagnostics/shared-actions) | `Shell` | **31** | 🟪🟪 |
 | [`consumer-app`](https://github.com/agilusdiagnostics/consumer-app) | `TypeScript` | **3** | 🟪 |
-| [`tracking-web`](https://github.com/agilusdiagnostics/tracking-web) | `TypeScript` | **2** | 🟪 |
+| [`consumer-service`](https://github.com/agilusdiagnostics/consumer-service) | `Java` | **2** | 🟪 |
 <!-- WORKING_ON_END -->
 
 ---
@@ -101,12 +101,12 @@ Building reliable cloud infrastructure for better healthcare
 |:-----------|----:|----:|----:|----:|:------|:------:|:-----:|
 | `gcp-platform-ops` | 17 | 20 | 6 | 88 | 🟩 🟩 🟩 🟩🟩🟩🟩 | **131** | 🔥 |
 | `.github-private` | 20 | 27 | 28 | 28 | 🟩🟩🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 | **103** | ✔️ |
-| `phlebo-parent` | 10 | 6 | 14 | 17 | 🟩🟩🟩 🟩🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 | **47** | ⬆️ |
-| `gcp-cloudrun-sources` | 10 | 10 | 4 | 18 | 🟩🟩🟩 🟩🟩🟩 🟩 🟩🟩🟩🟩 | **42** | 🔥 |
-| `tracking-service` | 0 | 2 | 0 | 1 | ⬜ 🟩🟩🟩🟩 ⬜ 🟩🟩 | **3** | ✨ |
+| `edos-service-java` | 0 | 0 | 0 | 10 | ⬜ ⬜ ⬜ 🟩🟩🟩🟩 | **10** | ✨ |
+| `elastic-service` | 1 | 5 | 1 | 2 | 🟩 🟩🟩🟩🟩 🟩 🟩🟩 | **9** | 🔥 |
+| `logistics-service` | 0 | 0 | 0 | 0 | ⬜⬜⬜⬜ | **0** | 💤 |
 <!-- WEEKLY_ACTIVITY_END -->
 
-> 🔄 Auto-updated every 6 hours via GitHub Actions. Last updated: **December 07, 2026 11:04 AM IST**
+> 🔄 Auto-updated every 6 hours via GitHub Actions. Last updated: **December 07, 2026 11:31 PM IST**
 
 ---
 
