@@ -99,14 +99,14 @@ Building reliable cloud infrastructure for better healthcare
 <!-- WEEKLY_ACTIVITY_START -->
 | Repository | W‑3 | W‑2 | W‑1 | Now | Activity Graph | Last 4w Commits | Trend |
 |:-----------|----:|----:|----:|----:|:------|:------:|:-----:|
-| `.github-private` | 22 | 28 | 28 | 28 | 🟩🟩🟩🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 | **106** | ✔️ |
-| `consumer-service` | 20 | 2 | 11 | 3 | 🟩🟩🟩🟩 🟩 🟩🟩🟩 🟩 | **36** | ⚠️ |
-| `elastic-service` | 4 | 2 | 2 | 5 | 🟩🟩🟩🟩 🟩🟩 🟩🟩 🟩🟩🟩🟩 | **13** | 🔥 |
-| `phlebo-app` | 0 | 0 | 1 | 2 | ⬜ ⬜ 🟩🟩 🟩🟩🟩🟩 | **3** | 🔥 |
-| `logistics-service` | 0 | 0 | 0 | 2 | ⬜ ⬜ ⬜ 🟩🟩🟩🟩 | **2** | ✨ |
+| `.github-private` | 23 | 28 | 28 | 28 | 🟩🟩🟩🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 | **107** | ✔️ |
+| `phlebo-parent` | 7 | 14 | 16 | 14 | 🟩🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 | **51** | ⬇️ |
+| `consumer-service` | 13 | 2 | 10 | 7 | 🟩🟩🟩🟩 🟩 🟩🟩🟩🟩 🟩🟩🟩 | **32** | ⚠️ |
+| `edos-service-java` | 0 | 0 | 9 | 2 | ⬜ ⬜ 🟩🟩🟩🟩 🟩 | **11** | ⚠️ |
+| `consumer-web` | 6 | 1 | 3 | 0 | 🟩🟩🟩🟩 🟩 🟩🟩 ⬜ | **10** | ⚠️ |
 <!-- WEEKLY_ACTIVITY_END -->
 
-> 🔄 Auto-updated every 6 hours via GitHub Actions. Last updated: **December 09, 2026 02:23 PM IST**
+> 🔄 Auto-updated every 6 hours via GitHub Actions. Last updated: **December 10, 2026 07:32 AM IST**
 
 ---
 
