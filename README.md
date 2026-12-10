@@ -55,7 +55,7 @@ Building reliable cloud infrastructure for better healthcare
 <!-- GITHUB_STATS_START -->
 | Stat | Count |
 |:-----|------:|
-| 💻 Total Commits (30d) | **262** |
+| 💻 Total Commits (30d) | **259** |
 | 🔁 Pull Requests | **15** |
 | 📂 Repos Contributed To | **13** |
 | 🏢 Total Org Repos | **46** |
@@ -68,7 +68,7 @@ Building reliable cloud infrastructure for better healthcare
 <!-- TOP_LANGUAGES_START -->
 | Language | Usage | Share |
 |:---------|:------|------:|
-| **PHP** | 🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦 | `41.6%` |
+| **PHP** | 🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦 | `41.5%` |
 | **JavaScript** | 🟨🟨🟨🟨🟨🟨🟨🟨🟨 | `36.8%` |
 | **CSS** | 🟪🟪 | `8.7%` |
 | **Java** | 🟧 | `5.2%` |
@@ -85,11 +85,11 @@ Building reliable cloud infrastructure for better healthcare
 <!-- WORKING_ON_START -->
 | Repository | Language | My Commits (30d) | Activity |
 |:-----------|:--------:|:----------------:|:---------|
-| [`gcp-platform-ops`](https://github.com/agilusdiagnostics/gcp-platform-ops) | `Shell` | **169** | 🟪🟪🟪🟦🟦🟦🟦🟩🟩🟩 |
-| [`gcp-cloudrun-sources`](https://github.com/agilusdiagnostics/gcp-cloudrun-sources) | `Python` | **47** | 🟪🟪🟪 |
-| [`shared-actions`](https://github.com/agilusdiagnostics/shared-actions) | `Shell` | **31** | 🟪🟪 |
+| [`gcp-platform-ops`](https://github.com/agilusdiagnostics/gcp-platform-ops) | `Shell` | **168** | 🟪🟪🟪🟦🟦🟦🟦🟩🟩🟩 |
+| [`gcp-cloudrun-sources`](https://github.com/agilusdiagnostics/gcp-cloudrun-sources) | `Python` | **46** | 🟪🟪🟪 |
+| [`shared-actions`](https://github.com/agilusdiagnostics/shared-actions) | `Shell` | **30** | 🟪🟪 |
 | [`consumer-app`](https://github.com/agilusdiagnostics/consumer-app) | `TypeScript` | **3** | 🟪 |
-| [`consumer-service`](https://github.com/agilusdiagnostics/consumer-service) | `Java` | **2** | 🟪 |
+| [`tracking-service`](https://github.com/agilusdiagnostics/tracking-service) | `Java` | **2** | 🟪 |
 <!-- WORKING_ON_END -->
 
 ---
@@ -101,12 +101,12 @@ Building reliable cloud infrastructure for better healthcare
 |:-----------|----:|----:|----:|----:|:------|:------:|:-----:|
 | `.github-private` | 23 | 28 | 28 | 28 | 🟩🟩🟩🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 | **107** | ✔️ |
 | `phlebo-parent` | 7 | 14 | 16 | 14 | 🟩🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 | **51** | ⬇️ |
-| `consumer-service` | 13 | 2 | 10 | 7 | 🟩🟩🟩🟩 🟩 🟩🟩🟩🟩 🟩🟩🟩 | **32** | ⚠️ |
-| `edos-service-java` | 0 | 0 | 9 | 2 | ⬜ ⬜ 🟩🟩🟩🟩 🟩 | **11** | ⚠️ |
-| `consumer-web` | 6 | 1 | 3 | 0 | 🟩🟩🟩🟩 🟩 🟩🟩 ⬜ | **10** | ⚠️ |
+| `elastic-service` | 4 | 2 | 2 | 5 | 🟩🟩🟩🟩 🟩🟩 🟩🟩 🟩🟩🟩🟩 | **13** | 🔥 |
+| `sales-service` | 0 | 0 | 0 | 5 | ⬜ ⬜ ⬜ 🟩🟩🟩🟩 | **5** | ✨ |
+| `logistics-service` | 0 | 0 | 0 | 3 | ⬜ ⬜ ⬜ 🟩🟩🟩🟩 | **3** | ✨ |
 <!-- WEEKLY_ACTIVITY_END -->
 
-> 🔄 Auto-updated every 6 hours via GitHub Actions. Last updated: **December 10, 2026 07:32 AM IST**
+> 🔄 Auto-updated every 6 hours via GitHub Actions. Last updated: **December 11, 2026 03:14 AM IST**
 
 ---
 
