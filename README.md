@@ -55,7 +55,7 @@ Building reliable cloud infrastructure for better healthcare
 <!-- GITHUB_STATS_START -->
 | Stat | Count |
 |:-----|------:|
-| 💻 Total Commits (30d) | **242** |
+| 💻 Total Commits (30d) | **241** |
 | 🔁 Pull Requests | **15** |
 | 📂 Repos Contributed To | **13** |
 | 🏢 Total Org Repos | **46** |
@@ -87,7 +87,7 @@ Building reliable cloud infrastructure for better healthcare
 |:-----------|:--------:|:----------------:|:---------|
 | [`gcp-platform-ops`](https://github.com/agilusdiagnostics/gcp-platform-ops) | `Shell` | **161** | 🟪🟪🟪🟦🟦🟦🟦🟩🟩🟩 |
 | [`gcp-cloudrun-sources`](https://github.com/agilusdiagnostics/gcp-cloudrun-sources) | `Python` | **42** | 🟪🟪🟪 |
-| [`shared-actions`](https://github.com/agilusdiagnostics/shared-actions) | `Shell` | **24** | 🟪 |
+| [`shared-actions`](https://github.com/agilusdiagnostics/shared-actions) | `Shell` | **23** | 🟪 |
 | [`consumer-app`](https://github.com/agilusdiagnostics/consumer-app) | `TypeScript` | **3** | 🟪 |
 | [`tracking-service`](https://github.com/agilusdiagnostics/tracking-service) | `Java` | **2** | 🟪 |
 <!-- WORKING_ON_END -->
@@ -99,14 +99,14 @@ Building reliable cloud infrastructure for better healthcare
 <!-- WEEKLY_ACTIVITY_START -->
 | Repository | W‑3 | W‑2 | W‑1 | Now | Activity Graph | Last 4w Commits | Trend |
 |:-----------|----:|----:|----:|----:|:------|:------:|:-----:|
-| `elastic-service` | 6 | 0 | 2 | 5 | 🟩🟩🟩🟩 ⬜ 🟩🟩 🟩🟩🟩🟩 | **13** | 🔥 |
-| `sales-service` | 0 | 0 | 0 | 6 | ⬜ ⬜ ⬜ 🟩🟩🟩🟩 | **6** | ✨ |
-| `logistics-service` | 0 | 0 | 0 | 4 | ⬜ ⬜ ⬜ 🟩🟩🟩🟩 | **4** | ✨ |
-| `tracking-service` | 2 | 0 | 0 | 2 | 🟩🟩🟩🟩 ⬜ ⬜ 🟩🟩🟩🟩 | **4** | ✨ |
-| `consumer-app` | 1 | 1 | 2 | 0 | 🟩🟩 🟩🟩 🟩🟩🟩🟩 ⬜ | **4** | ⚠️ |
+| `.github-private` | 25 | 28 | 28 | 28 | 🟩🟩🟩🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 | **109** | ✔️ |
+| `consumer-service` | 4 | 9 | 3 | 8 | 🟩🟩 🟩🟩🟩🟩 🟩🟩 🟩🟩🟩🟩 | **24** | 🔥 |
+| `logistics-service` | 0 | 0 | 0 | 6 | ⬜ ⬜ ⬜ 🟩🟩🟩🟩 | **6** | ✨ |
+| `agilus-pulse-portal` | 1 | 1 | 2 | 1 | 🟩🟩 🟩🟩 🟩🟩🟩🟩 🟩🟩 | **5** | ⚠️ |
+| `tracking-service` | 2 | 0 | 1 | 1 | 🟩🟩🟩🟩 ⬜ 🟩🟩 🟩🟩 | **4** | ✔️ |
 <!-- WEEKLY_ACTIVITY_END -->
 
-> 🔄 Auto-updated every 6 hours via GitHub Actions. Last updated: **December 11, 2026 06:32 PM IST**
+> 🔄 Auto-updated every 6 hours via GitHub Actions. Last updated: **December 12, 2026 02:31 PM IST**
 
 ---
 
