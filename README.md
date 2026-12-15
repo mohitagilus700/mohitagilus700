@@ -55,7 +55,7 @@ Building reliable cloud infrastructure for better healthcare
 <!-- GITHUB_STATS_START -->
 | Stat | Count |
 |:-----|------:|
-| 💻 Total Commits (30d) | **276** |
+| 💻 Total Commits (30d) | **273** |
 | 🔁 Pull Requests | **15** |
 | 📂 Repos Contributed To | **12** |
 | 🏢 Total Org Repos | **46** |
@@ -85,8 +85,8 @@ Building reliable cloud infrastructure for better healthcare
 <!-- WORKING_ON_START -->
 | Repository | Language | My Commits (30d) | Activity |
 |:-----------|:--------:|:----------------:|:---------|
-| [`gcp-platform-ops`](https://github.com/agilusdiagnostics/gcp-platform-ops) | `Shell` | **187** | 🟪🟪🟪🟦🟦🟦🟦🟩🟩🟩 |
-| [`gcp-cloudrun-sources`](https://github.com/agilusdiagnostics/gcp-cloudrun-sources) | `Python` | **50** | 🟪🟪🟪 |
+| [`gcp-platform-ops`](https://github.com/agilusdiagnostics/gcp-platform-ops) | `Shell` | **186** | 🟪🟪🟪🟦🟦🟦🟦🟩🟩🟩 |
+| [`gcp-cloudrun-sources`](https://github.com/agilusdiagnostics/gcp-cloudrun-sources) | `Python` | **48** | 🟪🟪🟪 |
 | [`shared-actions`](https://github.com/agilusdiagnostics/shared-actions) | `Shell` | **26** | 🟪 |
 | [`tracking-service`](https://github.com/agilusdiagnostics/tracking-service) | `Java` | **3** | 🟪 |
 | [`agilus-wordpress-web`](https://github.com/agilusdiagnostics/agilus-wordpress-web) | `PHP` | **2** | 🟪 |
@@ -99,14 +99,14 @@ Building reliable cloud infrastructure for better healthcare
 <!-- WEEKLY_ACTIVITY_START -->
 | Repository | W‑3 | W‑2 | W‑1 | Now | Activity Graph | Last 4w Commits | Trend |
 |:-----------|----:|----:|----:|----:|:------|:------:|:-----:|
-| `phlebo-parent` | 6 | 14 | 17 | 11 | 🟩🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 🟩🟩🟩 | **48** | ⚠️ |
-| `consumer-service` | 4 | 9 | 3 | 8 | 🟩🟩 🟩🟩🟩🟩 🟩🟩 🟩🟩🟩🟩 | **24** | 🔥 |
+| `.github-private` | 28 | 28 | 28 | 28 | 🟩🟩🟩🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 | **112** | ✔️ |
+| `phlebo-parent` | 9 | 17 | 12 | 14 | 🟩🟩🟩 🟩🟩🟩🟩 🟩🟩🟩 🟩🟩🟩🟩 | **52** | ⬆️ |
 | `elastic-service` | 5 | 1 | 2 | 4 | 🟩🟩🟩🟩 🟩 🟩🟩 🟩🟩🟩🟩 | **12** | 🔥 |
-| `logistics-service` | 0 | 0 | 0 | 6 | ⬜ ⬜ ⬜ 🟩🟩🟩🟩 | **6** | ✨ |
-| `tracking-service` | 2 | 0 | 1 | 1 | 🟩🟩🟩🟩 ⬜ 🟩🟩 🟩🟩 | **4** | ✔️ |
+| `phlebo-app` | 0 | 0 | 3 | 2 | ⬜ ⬜ 🟩🟩🟩🟩 🟩🟩🟩 | **5** | ⚠️ |
+| `user-service` | 0 | 0 | 1 | 1 | ⬜ ⬜ 🟩🟩🟩🟩 🟩🟩🟩🟩 | **2** | ✔️ |
 <!-- WEEKLY_ACTIVITY_END -->
 
-> 🔄 Auto-updated every 6 hours via GitHub Actions. Last updated: **December 14, 2026 05:21 PM IST**
+> 🔄 Auto-updated every 6 hours via GitHub Actions. Last updated: **December 15, 2026 02:46 PM IST**
 
 ---
 
