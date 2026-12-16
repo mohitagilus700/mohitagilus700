@@ -55,7 +55,7 @@ Building reliable cloud infrastructure for better healthcare
 <!-- GITHUB_STATS_START -->
 | Stat | Count |
 |:-----|------:|
-| 💻 Total Commits (30d) | **273** |
+| 💻 Total Commits (30d) | **263** |
 | 🔁 Pull Requests | **15** |
 | 📂 Repos Contributed To | **12** |
 | 🏢 Total Org Repos | **46** |
@@ -85,11 +85,11 @@ Building reliable cloud infrastructure for better healthcare
 <!-- WORKING_ON_START -->
 | Repository | Language | My Commits (30d) | Activity |
 |:-----------|:--------:|:----------------:|:---------|
-| [`gcp-platform-ops`](https://github.com/agilusdiagnostics/gcp-platform-ops) | `Shell` | **186** | 🟪🟪🟪🟦🟦🟦🟦🟩🟩🟩 |
-| [`gcp-cloudrun-sources`](https://github.com/agilusdiagnostics/gcp-cloudrun-sources) | `Python` | **48** | 🟪🟪🟪 |
-| [`shared-actions`](https://github.com/agilusdiagnostics/shared-actions) | `Shell` | **26** | 🟪 |
+| [`gcp-platform-ops`](https://github.com/agilusdiagnostics/gcp-platform-ops) | `Shell` | **181** | 🟪🟪🟪🟦🟦🟦🟦🟩🟩🟩 |
+| [`gcp-cloudrun-sources`](https://github.com/agilusdiagnostics/gcp-cloudrun-sources) | `Python` | **45** | 🟪🟪 |
+| [`shared-actions`](https://github.com/agilusdiagnostics/shared-actions) | `Shell` | **24** | 🟪 |
 | [`tracking-service`](https://github.com/agilusdiagnostics/tracking-service) | `Java` | **3** | 🟪 |
-| [`agilus-wordpress-web`](https://github.com/agilusdiagnostics/agilus-wordpress-web) | `PHP` | **2** | 🟪 |
+| [`consumer-app`](https://github.com/agilusdiagnostics/consumer-app) | `TypeScript` | **2** | 🟪 |
 <!-- WORKING_ON_END -->
 
 ---
@@ -100,13 +100,13 @@ Building reliable cloud infrastructure for better healthcare
 | Repository | W‑3 | W‑2 | W‑1 | Now | Activity Graph | Last 4w Commits | Trend |
 |:-----------|----:|----:|----:|----:|:------|:------:|:-----:|
 | `.github-private` | 28 | 28 | 28 | 28 | 🟩🟩🟩🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 | **112** | ✔️ |
-| `phlebo-parent` | 9 | 17 | 12 | 14 | 🟩🟩🟩 🟩🟩🟩🟩 🟩🟩🟩 🟩🟩🟩🟩 | **52** | ⬆️ |
-| `elastic-service` | 5 | 1 | 2 | 4 | 🟩🟩🟩🟩 🟩 🟩🟩 🟩🟩🟩🟩 | **12** | 🔥 |
-| `phlebo-app` | 0 | 0 | 3 | 2 | ⬜ ⬜ 🟩🟩🟩🟩 🟩🟩🟩 | **5** | ⚠️ |
-| `user-service` | 0 | 0 | 1 | 1 | ⬜ ⬜ 🟩🟩🟩🟩 🟩🟩🟩🟩 | **2** | ✔️ |
+| `tracking-service` | 0 | 0 | 2 | 6 | ⬜ ⬜ 🟩🟩 🟩🟩🟩🟩 | **8** | 🔥 |
+| `consumer-app` | 0 | 3 | 0 | 1 | ⬜ 🟩🟩🟩🟩 ⬜ 🟩🟩 | **4** | ✨ |
+| `agilus-pulse-portal` | 0 | 2 | 1 | 1 | ⬜ 🟩🟩🟩🟩 🟩🟩 🟩🟩 | **4** | ✔️ |
+| `tracking-web` | 0 | 0 | 0 | 0 | ⬜⬜⬜⬜ | **0** | 💤 |
 <!-- WEEKLY_ACTIVITY_END -->
 
-> 🔄 Auto-updated every 6 hours via GitHub Actions. Last updated: **December 15, 2026 02:46 PM IST**
+> 🔄 Auto-updated every 6 hours via GitHub Actions. Last updated: **December 16, 2026 10:57 AM IST**
 
 ---
 
