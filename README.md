@@ -100,13 +100,13 @@ Building reliable cloud infrastructure for better healthcare
 | Repository | W‑3 | W‑2 | W‑1 | Now | Activity Graph | Last 4w Commits | Trend |
 |:-----------|----:|----:|----:|----:|:------|:------:|:-----:|
 | `.github-private` | 28 | 28 | 28 | 28 | 🟩🟩🟩🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 | **112** | ✔️ |
-| `consumer-web` | 2 | 3 | 0 | 4 | 🟩🟩 🟩🟩🟩 ⬜ 🟩🟩🟩🟩 | **9** | ✨ |
+| `consumer-web` | 1 | 3 | 0 | 5 | 🟩 🟩🟩🟩 ⬜ 🟩🟩🟩🟩 | **9** | ✨ |
 | `elastic-service` | 2 | 2 | 5 | 0 | 🟩🟩 🟩🟩 🟩🟩🟩🟩 ⬜ | **9** | ⚠️ |
-| `logistics-service` | 0 | 0 | 2 | 4 | ⬜ ⬜ 🟩🟩 🟩🟩🟩🟩 | **6** | 🔥 |
-| `consumer-app` | 0 | 3 | 0 | 1 | ⬜ 🟩🟩🟩🟩 ⬜ 🟩🟩 | **4** | ✨ |
+| `logistics-service` | 0 | 0 | 3 | 3 | ⬜ ⬜ 🟩🟩🟩🟩 🟩🟩🟩🟩 | **6** | ✔️ |
+| `consumer-app` | 0 | 3 | 0 | 2 | ⬜ 🟩🟩🟩🟩 ⬜ 🟩🟩🟩 | **5** | ✨ |
 <!-- WEEKLY_ACTIVITY_END -->
 
-> 🔄 Auto-updated every 6 hours via GitHub Actions. Last updated: **December 17, 2026 05:11 AM IST**
+> 🔄 Auto-updated every 6 hours via GitHub Actions. Last updated: **December 17, 2026 09:37 AM IST**
 
 ---
 
