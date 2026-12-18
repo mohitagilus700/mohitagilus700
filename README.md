@@ -99,14 +99,14 @@ Building reliable cloud infrastructure for better healthcare
 <!-- WEEKLY_ACTIVITY_START -->
 | Repository | W‑3 | W‑2 | W‑1 | Now | Activity Graph | Last 4w Commits | Trend |
 |:-----------|----:|----:|----:|----:|:------|:------:|:-----:|
+| `gcp-platform-ops` | 11 | 48 | 78 | 42 | 🟩 🟩🟩🟩 🟩🟩🟩🟩 🟩🟩🟩 | **179** | ⚠️ |
 | `.github-private` | 28 | 28 | 28 | 28 | 🟩🟩🟩🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 | **112** | ✔️ |
-| `logistics-service` | 0 | 0 | 3 | 3 | ⬜ ⬜ 🟩🟩🟩🟩 🟩🟩🟩🟩 | **6** | ✔️ |
-| `agilus-pulse-portal` | 1 | 2 | 1 | 0 | 🟩🟩 🟩🟩🟩🟩 🟩🟩 ⬜ | **4** | ⚠️ |
-| `sentinel-service` | 0 | 0 | 3 | 0 | ⬜ ⬜ 🟩🟩🟩🟩 ⬜ | **3** | ⚠️ |
-| `user-service` | 0 | 0 | 2 | 0 | ⬜ ⬜ 🟩🟩🟩🟩 ⬜ | **2** | ⚠️ |
+| `phlebo-parent` | 13 | 18 | 11 | 9 | 🟩🟩🟩 🟩🟩🟩🟩 🟩🟩🟩 🟩🟩 | **51** | ⬇️ |
+| `consumer-web` | 2 | 1 | 3 | 2 | 🟩🟩🟩 🟩🟩 🟩🟩🟩🟩 🟩🟩🟩 | **8** | ⚠️ |
+| `logistics-service` | 0 | 0 | 4 | 2 | ⬜ ⬜ 🟩🟩🟩🟩 🟩🟩 | **6** | ⚠️ |
 <!-- WEEKLY_ACTIVITY_END -->
 
-> 🔄 Auto-updated every 6 hours via GitHub Actions. Last updated: **December 18, 2026 03:10 AM IST**
+> 🔄 Auto-updated every 6 hours via GitHub Actions. Last updated: **December 18, 2026 05:20 PM IST**
 
 ---
 
