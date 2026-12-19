@@ -102,7 +102,28 @@ def api(url):
             throttled = exc.code == 429 or (
                 exc.code == 403 and (retry_after is not None or remaining == "0")
             )
-            if throttled or exc.code >= 500:
+            # Read the response BODY, not just the status line. GitHub explains 4xx
+            # failures in the body -- a 422 in particular carries a `message` plus an
+            # `errors` array naming the offending qualifier -- and discarding it made
+            # run 31779938138's search failure undiagnosable from the logs alone.
+            # Read it BEFORE classifying: the body is what tells a 422 timeout apart.
+            message, detail = "", ""
+            try:
+                raw = exc.read()
+                if raw:
+                    parsed = json.loads(raw)
+                    message = str(parsed.get("message", ""))
+                    detail = f" | {message} {parsed.get('errors', '')}".rstrip()
+            except (OSError, ValueError, AttributeError):
+                pass
+            # GitHub's server-side query timeout is ALSO a 422, with the message "The
+            # request is taking too long to process" (run 50217462114, 2026-12-18:
+            # /repos/agilusdiagnostics/go-consumer-service/commits?author=...&since=...).
+            # Unlike the other 422s it says nothing about the query being wrong -- the
+            # same query succeeded in the runs before and after -- so it is retried like
+            # a 5xx. Any other 422 still fails fast below.
+            server_timeout = exc.code == 422 and "taking too long" in message.lower()
+            if throttled or server_timeout or exc.code >= 500:
                 if attempt < API_ATTEMPTS:
                     # Honour Retry-After when GitHub sends it; it knows better than we do.
                     delay = API_BACKOFF_BASE**attempt
@@ -110,19 +131,9 @@ def api(url):
                         delay = max(delay, min(int(retry_after), 60))
                     time.sleep(delay)
                     continue
-                raise ApiError(f"{exc} for {url} after {API_ATTEMPTS} attempts") from exc
-            # Read the response BODY, not just the status line. GitHub explains 4xx
-            # failures in the body -- a 422 in particular carries a `message` plus an
-            # `errors` array naming the offending qualifier -- and discarding it made
-            # run 31779938138's search failure undiagnosable from the logs alone.
-            detail = ""
-            try:
-                raw = exc.read()
-                if raw:
-                    parsed = json.loads(raw)
-                    detail = f" | {parsed.get('message', '')} {parsed.get('errors', '')}".rstrip()
-            except (OSError, ValueError, AttributeError):
-                pass
+                raise ApiError(
+                    f"{exc} for {url}{detail} after {API_ATTEMPTS} attempts"
+                ) from exc
 
             # 403 (not throttled) and 422 mean "not permitted" / "cannot be resolved",
             # which is UNKNOWN, not "nothing". Raising keeps that distinction: returning
@@ -533,7 +544,11 @@ def main():
 
     # 2. Per-repo: my commits, languages, participation
     print("Fetching per-repo stats...")
-    since_30d = (datetime.now(timezone.utc) - timedelta(days=30)).isoformat()
+    # GitHub's documented ISO 8601 form, YYYY-MM-DDTHH:MM:SSZ. isoformat() gave
+    # "...06.169394+00:00", and a bare "+" in a query string decodes as a space.
+    since_30d = (datetime.now(timezone.utc) - timedelta(days=30)).strftime(
+        "%Y-%m-%dT%H:%M:%SZ"
+    )
     lang_totals = {}
     repo_data = []
     total_commits = 0
