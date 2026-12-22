@@ -55,7 +55,7 @@ Building reliable cloud infrastructure for better healthcare
 <!-- GITHUB_STATS_START -->
 | Stat | Count |
 |:-----|------:|
-| 💻 Total Commits (30d) | **318** |
+| 💻 Total Commits (30d) | **329** |
 | 🔁 Pull Requests | **15** |
 | 📂 Repos Contributed To | **14** |
 | 🏢 Total Org Repos | **46** |
@@ -85,7 +85,7 @@ Building reliable cloud infrastructure for better healthcare
 <!-- WORKING_ON_START -->
 | Repository | Language | My Commits (30d) | Activity |
 |:-----------|:--------:|:----------------:|:---------|
-| [`gcp-platform-ops`](https://github.com/agilusdiagnostics/gcp-platform-ops) | `Shell` | **223** | 🟪🟪🟪🟦🟦🟦🟦🟩🟩🟩 |
+| [`gcp-platform-ops`](https://github.com/agilusdiagnostics/gcp-platform-ops) | `Shell` | **234** | 🟪🟪🟪🟦🟦🟦🟦🟩🟩🟩 |
 | [`gcp-cloudrun-sources`](https://github.com/agilusdiagnostics/gcp-cloudrun-sources) | `Python` | **54** | 🟪🟪 |
 | [`shared-actions`](https://github.com/agilusdiagnostics/shared-actions) | `Shell` | **24** | 🟪 |
 | [`agilus-wordpress-web`](https://github.com/agilusdiagnostics/agilus-wordpress-web) | `PHP` | **4** | 🟪 |
@@ -101,12 +101,12 @@ Building reliable cloud infrastructure for better healthcare
 |:-----------|----:|----:|----:|----:|:------|:------:|:-----:|
 | `gcp-platform-ops` | 9 | 104 | 46 | 55 | 🟩 🟩🟩🟩🟩 🟩🟩 🟩🟩🟩 | **214** | ⬆️ |
 | `.github-private` | 28 | 28 | 28 | 28 | 🟩🟩🟩🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 | **112** | ✔️ |
-| `gcp-cloudrun-sources` | 9 | 15 | 15 | 15 | 🟩🟩🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 | **54** | ✔️ |
-| `shared-actions` | 7 | 8 | 13 | 3 | 🟩🟩🟩 🟩🟩🟩 🟩🟩🟩🟩 🟩 | **31** | ⚠️ |
-| `consumer-service` | 11 | 2 | 8 | 1 | 🟩🟩🟩🟩 🟩 🟩🟩🟩 🟩 | **22** | ⚠️ |
+| `agilus-pulse-portal` | 1 | 2 | 1 | 2 | 🟩🟩 🟩🟩🟩🟩 🟩🟩 🟩🟩🟩🟩 | **6** | 🔥 |
+| `pulse-cms-service` | 5 | 0 | 0 | 0 | 🟩🟩🟩🟩 ⬜ ⬜ ⬜ | **5** | 💤 |
+| `user-service` | 0 | 1 | 1 | 2 | ⬜ 🟩🟩 🟩🟩 🟩🟩🟩🟩 | **4** | 🔥 |
 <!-- WEEKLY_ACTIVITY_END -->
 
-> 🔄 Auto-updated every 6 hours via GitHub Actions. Last updated: **December 22, 2026 06:47 PM IST**
+> 🔄 Auto-updated every 6 hours via GitHub Actions. Last updated: **December 23, 2026 04:10 AM IST**
 
 ---
 
