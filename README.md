@@ -99,14 +99,14 @@ Building reliable cloud infrastructure for better healthcare
 <!-- WEEKLY_ACTIVITY_START -->
 | Repository | W‑3 | W‑2 | W‑1 | Now | Activity Graph | Last 4w Commits | Trend |
 |:-----------|----:|----:|----:|----:|:------|:------:|:-----:|
-| `gcp-platform-ops` | 9 | 104 | 46 | 55 | 🟩 🟩🟩🟩🟩 🟩🟩 🟩🟩🟩 | **214** | ⬆️ |
+| `gcp-platform-ops` | 24 | 101 | 34 | 73 | 🟩 🟩🟩🟩🟩 🟩🟩 🟩🟩🟩 | **232** | 🔥 |
 | `.github-private` | 28 | 28 | 28 | 28 | 🟩🟩🟩🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 | **112** | ✔️ |
-| `agilus-pulse-portal` | 1 | 2 | 1 | 2 | 🟩🟩 🟩🟩🟩🟩 🟩🟩 🟩🟩🟩🟩 | **6** | 🔥 |
+| `agilus-pulse-portal` | 2 | 1 | 1 | 2 | 🟩🟩🟩🟩 🟩🟩 🟩🟩 🟩🟩🟩🟩 | **6** | 🔥 |
 | `pulse-cms-service` | 5 | 0 | 0 | 0 | 🟩🟩🟩🟩 ⬜ ⬜ ⬜ | **5** | 💤 |
-| `user-service` | 0 | 1 | 1 | 2 | ⬜ 🟩🟩 🟩🟩 🟩🟩🟩🟩 | **4** | 🔥 |
+| `user-service` | 0 | 2 | 0 | 2 | ⬜ 🟩🟩🟩🟩 ⬜ 🟩🟩🟩🟩 | **4** | ✨ |
 <!-- WEEKLY_ACTIVITY_END -->
 
-> 🔄 Auto-updated every 6 hours via GitHub Actions. Last updated: **December 23, 2026 04:10 AM IST**
+> 🔄 Auto-updated every 6 hours via GitHub Actions. Last updated: **December 23, 2026 09:47 AM IST**
 
 ---
 
