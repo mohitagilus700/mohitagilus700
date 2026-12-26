@@ -55,7 +55,7 @@ Building reliable cloud infrastructure for better healthcare
 <!-- GITHUB_STATS_START -->
 | Stat | Count |
 |:-----|------:|
-| 💻 Total Commits (30d) | **435** |
+| 💻 Total Commits (30d) | **442** |
 | 🔁 Pull Requests | **15** |
 | 📂 Repos Contributed To | **21** |
 | 🏢 Total Org Repos | **46** |
@@ -85,11 +85,11 @@ Building reliable cloud infrastructure for better healthcare
 <!-- WORKING_ON_START -->
 | Repository | Language | My Commits (30d) | Activity |
 |:-----------|:--------:|:----------------:|:---------|
-| [`gcp-platform-ops`](https://github.com/agilusdiagnostics/gcp-platform-ops) | `Shell` | **290** | 🟪🟪🟪🟦🟦🟦🟦🟩🟩🟩 |
+| [`gcp-platform-ops`](https://github.com/agilusdiagnostics/gcp-platform-ops) | `Shell` | **297** | 🟪🟪🟪🟦🟦🟦🟦🟩🟩🟩 |
 | [`gcp-cloudrun-sources`](https://github.com/agilusdiagnostics/gcp-cloudrun-sources) | `Python` | **52** | 🟪🟪 |
 | [`shared-actions`](https://github.com/agilusdiagnostics/shared-actions) | `Shell` | **30** | 🟪 |
 | [`tracking-service`](https://github.com/agilusdiagnostics/tracking-service) | `Java` | **6** | 🟪 |
-| [`edos-service-java`](https://github.com/agilusdiagnostics/edos-service-java) | `Java` | **5** | 🟪 |
+| [`sentinel-service`](https://github.com/agilusdiagnostics/sentinel-service) | `Java` | **5** | 🟪 |
 <!-- WORKING_ON_END -->
 
 ---
@@ -100,13 +100,13 @@ Building reliable cloud infrastructure for better healthcare
 | Repository | W‑3 | W‑2 | W‑1 | Now | Activity Graph | Last 4w Commits | Trend |
 |:-----------|----:|----:|----:|----:|:------|:------:|:-----:|
 | `gcp-platform-ops` | 57 | 71 | 45 | 99 | 🟩🟩🟩 🟩🟩🟩 🟩🟩 🟩🟩🟩🟩 | **272** | 🔥 |
-| `.github-private` | 28 | 28 | 28 | 27 | 🟩🟩🟩🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 | **111** | ✔️ |
-| `shared-actions` | 13 | 2 | 11 | 15 | 🟩🟩🟩🟩 🟩 🟩🟩🟩 🟩🟩🟩🟩 | **41** | 🔥 |
+| `gcp-cloudrun-sources` | 17 | 11 | 10 | 18 | 🟩🟩🟩🟩 🟩🟩🟩 🟩🟩🟩 🟩🟩🟩🟩 | **56** | 🔥 |
+| `phlebo-parent` | 18 | 11 | 7 | 9 | 🟩🟩🟩🟩 🟩🟩🟩 🟩🟩 🟩🟩 | **45** | 🔥 |
 | `consumer-service` | 3 | 8 | 2 | 10 | 🟩🟩 🟩🟩🟩🟩 🟩 🟩🟩🟩🟩 | **23** | 🔥 |
-| `tracking-service` | 1 | 1 | 6 | 7 | 🟩 🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 | **15** | ⬆️ |
+| `elastic-service` | 2 | 4 | 1 | 4 | 🟩🟩 🟩🟩🟩🟩 🟩 🟩🟩🟩🟩 | **11** | 🔥 |
 <!-- WEEKLY_ACTIVITY_END -->
 
-> 🔄 Auto-updated every 6 hours via GitHub Actions. Last updated: **December 26, 2026 05:43 PM IST**
+> 🔄 Auto-updated every 6 hours via GitHub Actions. Last updated: **December 27, 2026 02:46 AM IST**
 
 ---
 
