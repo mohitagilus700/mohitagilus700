@@ -55,7 +55,7 @@ Building reliable cloud infrastructure for better healthcare
 <!-- GITHUB_STATS_START -->
 | Stat | Count |
 |:-----|------:|
-| 💻 Total Commits (30d) | **477** |
+| 💻 Total Commits (30d) | **499** |
 | 🔁 Pull Requests | **15** |
 | 📂 Repos Contributed To | **21** |
 | 🏢 Total Org Repos | **46** |
@@ -68,12 +68,12 @@ Building reliable cloud infrastructure for better healthcare
 <!-- TOP_LANGUAGES_START -->
 | Language | Usage | Share |
 |:---------|:------|------:|
-| **PHP** | 🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦 | `41.4%` |
+| **PHP** | 🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦 | `41.3%` |
 | **JavaScript** | 🟨🟨🟨🟨🟨🟨🟨🟨🟨 | `36.7%` |
 | **CSS** | 🟪🟪 | `8.6%` |
 | **Java** | 🟧 | `5.2%` |
 | **TypeScript** | 🟦 | `4.4%` |
-| **Shell** | 🟩 | `1.5%` |
+| **Shell** | 🟩 | `1.6%` |
 | **SCSS** | 🟦 | `1.2%` |
 | **Python** | 🟦 | `1.1%` |
 <!-- TOP_LANGUAGES_END -->
@@ -85,11 +85,11 @@ Building reliable cloud infrastructure for better healthcare
 <!-- WORKING_ON_START -->
 | Repository | Language | My Commits (30d) | Activity |
 |:-----------|:--------:|:----------------:|:---------|
-| [`gcp-platform-ops`](https://github.com/agilusdiagnostics/gcp-platform-ops) | `Shell` | **325** | 🟪🟪🟪🟦🟦🟦🟦🟩🟩🟩 |
+| [`gcp-platform-ops`](https://github.com/agilusdiagnostics/gcp-platform-ops) | `Shell` | **336** | 🟪🟪🟪🟦🟦🟦🟦🟩🟩🟩 |
 | [`gcp-cloudrun-sources`](https://github.com/agilusdiagnostics/gcp-cloudrun-sources) | `Python` | **58** | 🟪🟪 |
 | [`shared-actions`](https://github.com/agilusdiagnostics/shared-actions) | `Shell` | **31** | 🟪 |
-| [`tracking-service`](https://github.com/agilusdiagnostics/tracking-service) | `Java` | **6** | 🟪 |
-| [`edos-service-java`](https://github.com/agilusdiagnostics/edos-service-java) | `Java` | **5** | 🟪 |
+| [`tracking-service`](https://github.com/agilusdiagnostics/tracking-service) | `Java` | **7** | 🟪 |
+| [`edos-service-java`](https://github.com/agilusdiagnostics/edos-service-java) | `Java` | **6** | 🟪 |
 <!-- WORKING_ON_END -->
 
 ---
@@ -100,13 +100,13 @@ Building reliable cloud infrastructure for better healthcare
 | Repository | W‑3 | W‑2 | W‑1 | Now | Activity Graph | Last 4w Commits | Trend |
 |:-----------|----:|----:|----:|----:|:------|:------:|:-----:|
 | `gcp-platform-ops` | 86 | 49 | 44 | 118 | 🟩🟩🟩 🟩🟩 🟩🟩 🟩🟩🟩🟩 | **297** | 🔥 |
-| `phlebo-parent` | 17 | 11 | 7 | 9 | 🟩🟩🟩🟩 🟩🟩🟩 🟩🟩 🟩🟩🟩 | **44** | 🔥 |
+| `.github-private` | 28 | 28 | 28 | 27 | 🟩🟩🟩🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 | **111** | ✔️ |
 | `edos-service-java` | 10 | 2 | 0 | 5 | 🟩🟩🟩🟩 🟩 ⬜ 🟩🟩 | **17** | ✨ |
 | `tracking-service` | 1 | 1 | 6 | 7 | 🟩 🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 | **15** | ⬆️ |
-| `sales-service` | 1 | 5 | 0 | 4 | 🟩 🟩🟩🟩🟩 ⬜ 🟩🟩🟩🟩 | **10** | ✨ |
+| `pulse-cms-service` | 4 | 0 | 0 | 4 | 🟩🟩🟩🟩 ⬜ ⬜ 🟩🟩🟩🟩 | **8** | ✨ |
 <!-- WEEKLY_ACTIVITY_END -->
 
-> 🔄 Auto-updated every 6 hours via GitHub Actions. Last updated: **December 27, 2026 05:57 PM IST**
+> 🔄 Auto-updated every 6 hours via GitHub Actions. Last updated: **December 28, 2026 03:15 AM IST**
 
 ---
 
