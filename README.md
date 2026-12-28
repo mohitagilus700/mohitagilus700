@@ -55,7 +55,7 @@ Building reliable cloud infrastructure for better healthcare
 <!-- GITHUB_STATS_START -->
 | Stat | Count |
 |:-----|------:|
-| 💻 Total Commits (30d) | **499** |
+| 💻 Total Commits (30d) | **509** |
 | 🔁 Pull Requests | **15** |
 | 📂 Repos Contributed To | **21** |
 | 🏢 Total Org Repos | **46** |
@@ -85,9 +85,9 @@ Building reliable cloud infrastructure for better healthcare
 <!-- WORKING_ON_START -->
 | Repository | Language | My Commits (30d) | Activity |
 |:-----------|:--------:|:----------------:|:---------|
-| [`gcp-platform-ops`](https://github.com/agilusdiagnostics/gcp-platform-ops) | `Shell` | **336** | 🟪🟪🟪🟦🟦🟦🟦🟩🟩🟩 |
-| [`gcp-cloudrun-sources`](https://github.com/agilusdiagnostics/gcp-cloudrun-sources) | `Python` | **58** | 🟪🟪 |
-| [`shared-actions`](https://github.com/agilusdiagnostics/shared-actions) | `Shell` | **31** | 🟪 |
+| [`gcp-platform-ops`](https://github.com/agilusdiagnostics/gcp-platform-ops) | `Shell` | **338** | 🟪🟪🟪🟦🟦🟦🟦🟩🟩🟩 |
+| [`gcp-cloudrun-sources`](https://github.com/agilusdiagnostics/gcp-cloudrun-sources) | `Python` | **59** | 🟪🟪 |
+| [`shared-actions`](https://github.com/agilusdiagnostics/shared-actions) | `Shell` | **38** | 🟪 |
 | [`tracking-service`](https://github.com/agilusdiagnostics/tracking-service) | `Java` | **7** | 🟪 |
 | [`edos-service-java`](https://github.com/agilusdiagnostics/edos-service-java) | `Java` | **6** | 🟪 |
 <!-- WORKING_ON_END -->
@@ -99,14 +99,14 @@ Building reliable cloud infrastructure for better healthcare
 <!-- WEEKLY_ACTIVITY_START -->
 | Repository | W‑3 | W‑2 | W‑1 | Now | Activity Graph | Last 4w Commits | Trend |
 |:-----------|----:|----:|----:|----:|:------|:------:|:-----:|
-| `gcp-platform-ops` | 86 | 49 | 44 | 118 | 🟩🟩🟩 🟩🟩 🟩🟩 🟩🟩🟩🟩 | **297** | 🔥 |
-| `.github-private` | 28 | 28 | 28 | 27 | 🟩🟩🟩🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 | **111** | ✔️ |
-| `edos-service-java` | 10 | 2 | 0 | 5 | 🟩🟩🟩🟩 🟩 ⬜ 🟩🟩 | **17** | ✨ |
-| `tracking-service` | 1 | 1 | 6 | 7 | 🟩 🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 | **15** | ⬆️ |
-| `pulse-cms-service` | 4 | 0 | 0 | 4 | 🟩🟩🟩🟩 ⬜ ⬜ 🟩🟩🟩🟩 | **8** | ✨ |
+| `phlebo-parent` | 17 | 11 | 7 | 10 | 🟩🟩🟩🟩 🟩🟩🟩 🟩🟩 🟩🟩🟩 | **45** | 🔥 |
+| `consumer-service` | 3 | 8 | 2 | 12 | 🟩 🟩🟩🟩 🟩 🟩🟩🟩🟩 | **25** | 🔥 |
+| `edos-service-java` | 10 | 2 | 0 | 6 | 🟩🟩🟩🟩 🟩 ⬜ 🟩🟩🟩 | **18** | ✨ |
+| `tracking-service` | 1 | 1 | 6 | 8 | 🟩 🟩 🟩🟩🟩 🟩🟩🟩🟩 | **16** | 🔥 |
+| `user-service` | 1 | 1 | 1 | 6 | 🟩 🟩 🟩 🟩🟩🟩🟩 | **9** | 🔥 |
 <!-- WEEKLY_ACTIVITY_END -->
 
-> 🔄 Auto-updated every 6 hours via GitHub Actions. Last updated: **December 28, 2026 03:15 AM IST**
+> 🔄 Auto-updated every 6 hours via GitHub Actions. Last updated: **December 28, 2026 09:38 AM IST**
 
 ---
 
