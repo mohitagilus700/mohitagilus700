@@ -55,7 +55,7 @@ Building reliable cloud infrastructure for better healthcare
 <!-- GITHUB_STATS_START -->
 | Stat | Count |
 |:-----|------:|
-| 💻 Total Commits (30d) | **648** |
+| 💻 Total Commits (30d) | **650** |
 | 🔁 Pull Requests | **15** |
 | 📂 Repos Contributed To | **21** |
 | 🏢 Total Org Repos | **46** |
@@ -68,7 +68,7 @@ Building reliable cloud infrastructure for better healthcare
 <!-- TOP_LANGUAGES_START -->
 | Language | Usage | Share |
 |:---------|:------|------:|
-| **PHP** | 🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦 | `41.3%` |
+| **PHP** | 🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦 | `41.2%` |
 | **JavaScript** | 🟨🟨🟨🟨🟨🟨🟨🟨🟨 | `36.6%` |
 | **CSS** | 🟪🟪 | `8.5%` |
 | **Java** | 🟧 | `5.2%` |
@@ -85,9 +85,9 @@ Building reliable cloud infrastructure for better healthcare
 <!-- WORKING_ON_START -->
 | Repository | Language | My Commits (30d) | Activity |
 |:-----------|:--------:|:----------------:|:---------|
-| [`gcp-platform-ops`](https://github.com/agilusdiagnostics/gcp-platform-ops) | `Shell` | **411** | 🟪🟪🟪🟦🟦🟦🟦🟩🟩🟩 |
-| [`gcp-cloudrun-sources`](https://github.com/agilusdiagnostics/gcp-cloudrun-sources) | `Python` | **70** | 🟪🟪 |
-| [`shared-actions`](https://github.com/agilusdiagnostics/shared-actions) | `Shell` | **49** | 🟪 |
+| [`gcp-platform-ops`](https://github.com/agilusdiagnostics/gcp-platform-ops) | `Shell` | **421** | 🟪🟪🟪🟦🟦🟦🟦🟩🟩🟩 |
+| [`gcp-cloudrun-sources`](https://github.com/agilusdiagnostics/gcp-cloudrun-sources) | `Python` | **64** | 🟪🟪 |
+| [`shared-actions`](https://github.com/agilusdiagnostics/shared-actions) | `Shell` | **47** | 🟪 |
 | [`tracking-service`](https://github.com/agilusdiagnostics/tracking-service) | `Java` | **11** | 🟪 |
 | [`logistics-service`](https://github.com/agilusdiagnostics/logistics-service) | `Java` | **10** | 🟪 |
 <!-- WORKING_ON_END -->
@@ -99,14 +99,14 @@ Building reliable cloud infrastructure for better healthcare
 <!-- WEEKLY_ACTIVITY_START -->
 | Repository | W‑3 | W‑2 | W‑1 | Now | Activity Graph | Last 4w Commits | Trend |
 |:-----------|----:|----:|----:|----:|:------|:------:|:-----:|
-| `gcp-platform-ops` | 101 | 34 | 73 | 174 | 🟩🟩🟩 🟩 🟩🟩 🟩🟩🟩🟩 | **382** | 🔥 |
 | `.github-private` | 28 | 28 | 28 | 27 | 🟩🟩🟩🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 | **111** | ✔️ |
-| `gcp-cloudrun-sources` | 20 | 9 | 17 | 14 | 🟩🟩🟩🟩 🟩🟩 🟩🟩🟩🟩 🟩🟩🟩 | **60** | ⬇️ |
-| `shared-actions` | 7 | 11 | 6 | 33 | 🟩 🟩🟩 🟩 🟩🟩🟩🟩 | **57** | 🔥 |
+| `consumer-service` | 3 | 7 | 2 | 21 | 🟩 🟩🟩 🟩 🟩🟩🟩🟩 | **33** | 🔥 |
+| `elastic-service` | 5 | 0 | 1 | 9 | 🟩🟩🟩 ⬜ 🟩 🟩🟩🟩🟩 | **15** | 🔥 |
 | `consumer-web` | 0 | 4 | 2 | 2 | ⬜ 🟩🟩🟩🟩 🟩🟩 🟩🟩 | **8** | ✔️ |
+| `agilus-pulse-portal` | 1 | 1 | 2 | 2 | 🟩🟩 🟩🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 | **6** | ✔️ |
 <!-- WEEKLY_ACTIVITY_END -->
 
-> 🔄 Auto-updated every 6 hours via GitHub Actions. Last updated: **December 30, 2026 09:57 AM IST**
+> 🔄 Auto-updated every 6 hours via GitHub Actions. Last updated: **December 30, 2026 06:59 PM IST**
 
 ---
 
