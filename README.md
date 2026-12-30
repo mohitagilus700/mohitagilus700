@@ -55,7 +55,7 @@ Building reliable cloud infrastructure for better healthcare
 <!-- GITHUB_STATS_START -->
 | Stat | Count |
 |:-----|------:|
-| 💻 Total Commits (30d) | **630** |
+| 💻 Total Commits (30d) | **648** |
 | 🔁 Pull Requests | **15** |
 | 📂 Repos Contributed To | **21** |
 | 🏢 Total Org Repos | **46** |
@@ -85,9 +85,9 @@ Building reliable cloud infrastructure for better healthcare
 <!-- WORKING_ON_START -->
 | Repository | Language | My Commits (30d) | Activity |
 |:-----------|:--------:|:----------------:|:---------|
-| [`gcp-platform-ops`](https://github.com/agilusdiagnostics/gcp-platform-ops) | `Shell` | **401** | 🟪🟪🟪🟦🟦🟦🟦🟩🟩🟩 |
-| [`gcp-cloudrun-sources`](https://github.com/agilusdiagnostics/gcp-cloudrun-sources) | `Python` | **63** | 🟪🟪 |
-| [`shared-actions`](https://github.com/agilusdiagnostics/shared-actions) | `Shell` | **48** | 🟪 |
+| [`gcp-platform-ops`](https://github.com/agilusdiagnostics/gcp-platform-ops) | `Shell` | **411** | 🟪🟪🟪🟦🟦🟦🟦🟩🟩🟩 |
+| [`gcp-cloudrun-sources`](https://github.com/agilusdiagnostics/gcp-cloudrun-sources) | `Python` | **70** | 🟪🟪 |
+| [`shared-actions`](https://github.com/agilusdiagnostics/shared-actions) | `Shell` | **49** | 🟪 |
 | [`tracking-service`](https://github.com/agilusdiagnostics/tracking-service) | `Java` | **11** | 🟪 |
 | [`logistics-service`](https://github.com/agilusdiagnostics/logistics-service) | `Java` | **10** | 🟪 |
 <!-- WORKING_ON_END -->
@@ -99,14 +99,14 @@ Building reliable cloud infrastructure for better healthcare
 <!-- WEEKLY_ACTIVITY_START -->
 | Repository | W‑3 | W‑2 | W‑1 | Now | Activity Graph | Last 4w Commits | Trend |
 |:-----------|----:|----:|----:|----:|:------|:------:|:-----:|
+| `gcp-platform-ops` | 101 | 34 | 73 | 174 | 🟩🟩🟩 🟩 🟩🟩 🟩🟩🟩🟩 | **382** | 🔥 |
 | `.github-private` | 28 | 28 | 28 | 27 | 🟩🟩🟩🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 | **111** | ✔️ |
-| `consumer-service` | 2 | 8 | 1 | 15 | 🟩 🟩🟩🟩 🟩 🟩🟩🟩🟩 | **26** | 🔥 |
-| `logistics-service` | 2 | 4 | 0 | 8 | 🟩 🟩🟩 ⬜ 🟩🟩🟩🟩 | **14** | ✨ |
-| `consumer-web` | 0 | 4 | 2 | 1 | ⬜ 🟩🟩🟩🟩 🟩🟩 🟩 | **7** | ⚠️ |
-| `phlebo-app` | 3 | 2 | 2 | 0 | 🟩🟩🟩🟩 🟩🟩🟩 🟩🟩🟩 ⬜ | **7** | ⚠️ |
+| `gcp-cloudrun-sources` | 20 | 9 | 17 | 14 | 🟩🟩🟩🟩 🟩🟩 🟩🟩🟩🟩 🟩🟩🟩 | **60** | ⬇️ |
+| `shared-actions` | 7 | 11 | 6 | 33 | 🟩 🟩🟩 🟩 🟩🟩🟩🟩 | **57** | 🔥 |
+| `consumer-web` | 0 | 4 | 2 | 2 | ⬜ 🟩🟩🟩🟩 🟩🟩 🟩🟩 | **8** | ✔️ |
 <!-- WEEKLY_ACTIVITY_END -->
 
-> 🔄 Auto-updated every 6 hours via GitHub Actions. Last updated: **December 30, 2026 04:28 AM IST**
+> 🔄 Auto-updated every 6 hours via GitHub Actions. Last updated: **December 30, 2026 09:57 AM IST**
 
 ---
 
