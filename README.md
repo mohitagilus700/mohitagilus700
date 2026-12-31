@@ -55,7 +55,7 @@ Building reliable cloud infrastructure for better healthcare
 <!-- GITHUB_STATS_START -->
 | Stat | Count |
 |:-----|------:|
-| 💻 Total Commits (30d) | **650** |
+| 💻 Total Commits (30d) | **659** |
 | 🔁 Pull Requests | **15** |
 | 📂 Repos Contributed To | **21** |
 | 🏢 Total Org Repos | **46** |
@@ -85,8 +85,8 @@ Building reliable cloud infrastructure for better healthcare
 <!-- WORKING_ON_START -->
 | Repository | Language | My Commits (30d) | Activity |
 |:-----------|:--------:|:----------------:|:---------|
-| [`gcp-platform-ops`](https://github.com/agilusdiagnostics/gcp-platform-ops) | `Shell` | **421** | 🟪🟪🟪🟦🟦🟦🟦🟩🟩🟩 |
-| [`gcp-cloudrun-sources`](https://github.com/agilusdiagnostics/gcp-cloudrun-sources) | `Python` | **64** | 🟪🟪 |
+| [`gcp-platform-ops`](https://github.com/agilusdiagnostics/gcp-platform-ops) | `Shell` | **430** | 🟪🟪🟪🟦🟦🟦🟦🟩🟩🟩 |
+| [`gcp-cloudrun-sources`](https://github.com/agilusdiagnostics/gcp-cloudrun-sources) | `Python` | **64** | 🟪 |
 | [`shared-actions`](https://github.com/agilusdiagnostics/shared-actions) | `Shell` | **47** | 🟪 |
 | [`tracking-service`](https://github.com/agilusdiagnostics/tracking-service) | `Java` | **11** | 🟪 |
 | [`logistics-service`](https://github.com/agilusdiagnostics/logistics-service) | `Java` | **10** | 🟪 |
@@ -99,14 +99,14 @@ Building reliable cloud infrastructure for better healthcare
 <!-- WEEKLY_ACTIVITY_START -->
 | Repository | W‑3 | W‑2 | W‑1 | Now | Activity Graph | Last 4w Commits | Trend |
 |:-----------|----:|----:|----:|----:|:------|:------:|:-----:|
-| `.github-private` | 28 | 28 | 28 | 27 | 🟩🟩🟩🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 | **111** | ✔️ |
-| `consumer-service` | 3 | 7 | 2 | 21 | 🟩 🟩🟩 🟩 🟩🟩🟩🟩 | **33** | 🔥 |
-| `elastic-service` | 5 | 0 | 1 | 9 | 🟩🟩🟩 ⬜ 🟩 🟩🟩🟩🟩 | **15** | 🔥 |
-| `consumer-web` | 0 | 4 | 2 | 2 | ⬜ 🟩🟩🟩🟩 🟩🟩 🟩🟩 | **8** | ✔️ |
-| `agilus-pulse-portal` | 1 | 1 | 2 | 2 | 🟩🟩 🟩🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 | **6** | ✔️ |
+| `gcp-platform-ops` | 105 | 40 | 80 | 181 | 🟩🟩🟩 🟩 🟩🟩 🟩🟩🟩🟩 | **406** | 🔥 |
+| `.github-private` | 28 | 28 | 27 | 28 | 🟩🟩🟩🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 🟩🟩🟩🟩 | **111** | ✔️ |
+| `consumer-service` | 7 | 4 | 6 | 26 | 🟩🟩 🟩 🟩 🟩🟩🟩🟩 | **43** | 🔥 |
+| `consumer-web` | 0 | 5 | 1 | 5 | ⬜ 🟩🟩🟩🟩 🟩 🟩🟩🟩🟩 | **11** | 🔥 |
+| `agilus-pulse-portal` | 1 | 0 | 4 | 0 | 🟩 ⬜ 🟩🟩🟩🟩 ⬜ | **5** | ⚠️ |
 <!-- WEEKLY_ACTIVITY_END -->
 
-> 🔄 Auto-updated every 6 hours via GitHub Actions. Last updated: **December 31, 2026 04:39 AM IST**
+> 🔄 Auto-updated every 6 hours via GitHub Actions. Last updated: **December 31, 2026 10:06 AM IST**
 
 ---
 
