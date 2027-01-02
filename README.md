@@ -55,7 +55,7 @@ Building reliable cloud infrastructure for better healthcare
 <!-- GITHUB_STATS_START -->
 | Stat | Count |
 |:-----|------:|
-| 💻 Total Commits (30d) | **657** |
+| 💻 Total Commits (30d) | **627** |
 | 🔁 Pull Requests | **15** |
 | 📂 Repos Contributed To | **19** |
 | 🏢 Total Org Repos | **46** |
@@ -85,9 +85,9 @@ Building reliable cloud infrastructure for better healthcare
 <!-- WORKING_ON_START -->
 | Repository | Language | My Commits (30d) | Activity |
 |:-----------|:--------:|:----------------:|:---------|
-| [`gcp-platform-ops`](https://github.com/agilusdiagnostics/gcp-platform-ops) | `Shell` | **431** | 🟪🟪🟪🟦🟦🟦🟦🟩🟩🟩 |
-| [`gcp-cloudrun-sources`](https://github.com/agilusdiagnostics/gcp-cloudrun-sources) | `Python` | **62** | 🟪 |
-| [`shared-actions`](https://github.com/agilusdiagnostics/shared-actions) | `Shell` | **45** | 🟪 |
+| [`gcp-platform-ops`](https://github.com/agilusdiagnostics/gcp-platform-ops) | `Shell` | **404** | 🟪🟪🟪🟦🟦🟦🟦🟩🟩🟩 |
+| [`gcp-cloudrun-sources`](https://github.com/agilusdiagnostics/gcp-cloudrun-sources) | `Python` | **61** | 🟪🟪 |
+| [`shared-actions`](https://github.com/agilusdiagnostics/shared-actions) | `Shell` | **43** | 🟪 |
 | [`tracking-service`](https://github.com/agilusdiagnostics/tracking-service) | `Java` | **11** | 🟪 |
 | [`logistics-service`](https://github.com/agilusdiagnostics/logistics-service) | `Java` | **10** | 🟪 |
 <!-- WORKING_ON_END -->
@@ -106,7 +106,7 @@ Building reliable cloud infrastructure for better healthcare
 | `tracking-web` | 0 | 2 | 1 | 0 | ⬜ 🟩🟩🟩🟩 🟩🟩 ⬜ | **3** | ⚠️ |
 <!-- WEEKLY_ACTIVITY_END -->
 
-> 🔄 Auto-updated every 6 hours via GitHub Actions. Last updated: **January 02, 2027 09:51 AM IST**
+> 🔄 Auto-updated every 6 hours via GitHub Actions. Last updated: **January 02, 2027 06:22 PM IST**
 
 ---
 
